@@ -1,29 +1,25 @@
-<h1 align="center">Hi 👋, I'm Ishan</h1>
-<h3 align="center">A passionate frontend developer from India</h3>
+<!-- ===================== HEADER ===================== --> <div align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Hi%2C%20I'm%20Ik-15&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Developer%20%7C%20Learner%20%7C%20Builder&descSize=18&descAlignY=58" alt="header" width="100%"/> <a href="https://github.com/Ik-15"> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub+profile+%F0%9F%91%8B;I+love+building+cool+things;Always+learning%2C+always+shipping+%F0%9F%9A%80" alt="Typing SVG" /> </a> <br/> <img src="https://komarev.com/ghpvc/?username=Ik-15&label=Profile%20Views&color=0e75b6&style=flat" alt="profile views"/> <a href="https://github.com/Ik-15?tab=followers"><img src="https://img.shields.io/github/followers/Ik-15?label=Followers&style=flat&logo=github&color=2c5364" alt="followers"/></a> <a href="https://github.com/Ik-15?tab=repositories"><img src="https://img.shields.io/badge/Public%20Repos-View-blue?style=flat&logo=github" alt="repos"/></a> </div>
+👨‍💻 About Me
+🔭 I'm currently working on [your current project]
+🌱 I'm currently learning [what you're learning]
+🤝 I'm looking to collaborate on [type of projects]
+💬 Ask me about [your topics]
+⚡ Fun fact: [something fun about you]
+🛠️ Tech Stack
+<div align="center"> <!-- Edit the list after ?i= . Names separated by commas. Full list: https://skillicons.dev --> <img src="https://skillicons.dev/icons?i=html,css,js,python,git,github,vscode&theme=dark" alt="skills"/> </div>
+📊 GitHub Analytics
+<div align="center"> <img height="180" src="https://github-readme-stats.vercel.app/api?username=Ik-15&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats"/> <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ik-15&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages"/> </div>
+🔥 Contribution Streak
+<div align="center"> <img src="https://streak-stats.demolab.com/?user=Ik-15&theme=tokyonight&hide_border=true" alt="GitHub streak"/> </div>
+📈 Contribution Activity Graph
+<div align="center"> <img src="https://github-readme-activity-graph.vercel.app/graph?username=Ik-15&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Graph" alt="Activity graph" width="100%"/> </div>
+🏆 Trophies
+<div align="center"> <img src="https://github-profile-trophy.vercel.app/?username=Ik-15&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=10" alt="Trophies"/> </div>
+🚀 Featured Projects
+<!-- Replace repo= with your actual repository names. Add or remove cards as you like. --> <div align="center"> <a href="https://github.com/Ik-15/REPO-NAME-1"> <img src="https://github-readme-stats.vercel.app/api/pin/?username=Ik-15&repo=REPO-NAME-1&theme=tokyonight&hide_border=true" alt="Project 1"/> </a> <a href="https://github.com/Ik-15/REPO-NAME-2"> <img src="https://github-readme-stats.vercel.app/api/pin/?username=Ik-15&repo=REPO-NAME-2&theme=tokyonight&hide_border=true" alt="Project 2"/> </a> <br/> <a href="https://github.com/Ik-15/REPO-NAME-3"> <img src="https://github-readme-stats.vercel.app/api/pin/?username=Ik-15&repo=REPO-NAME-3&theme=tokyonight&hide_border=true" alt="Project 3"/> </a> <a href="https://github.com/Ik-15/REPO-NAME-4"> <img src="https://github-readme-stats.vercel.app/api/pin/?username=Ik-15&repo=REPO-NAME-4&theme=tokyonight&hide_border=true" alt="Project 4"/> </a> </div>
+🌐 Connect With Me
+<div align="center"> <!-- Replace the URLs with your own, delete any you don't use -->
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=ik-15&label=Profile%20views&color=0e75b6&style=flat" alt="ik-15" /> </p>
+<a href="https://linkedin.com/in/YOUR-USERNAME"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a> <a href="mailto:your-email@example.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a> <a href="https://twitter.com/YOUR-USERNAME"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a> <a href="https://instagram.com/YOUR-USERNAME"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=ik-15" alt="ik-15" /></a> </p>
-
-- 🔭 I’m currently working on [Re-wear](https://github.com/Ik-15/Re-wear)
-
-- 🌱 I’m currently learning **artificial Intelligence and Machine Learning**
-
-- 💬 Ask me about **Full Stack Dev**
-
-- 📫 How to reach me **kamraik2020@gmail.com**
-
-- ⚡ Fun fact **I’m a die-hard Virat Kohli fan**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-</p>
-
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://redis.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" alt="redis" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://vuejs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original-wordmark.svg" alt="vuejs" width="40" height="40"/> </a> </p>
-
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=ik-15&show_icons=true&locale=en&layout=compact" alt="ik-15" /></p>
-
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=ik-15&show_icons=true&locale=en" alt="ik-15" /></p>
-
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=ik-15&" alt="ik-15" /></p>
+</div> <br/> <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=100&section=footer" alt="footer" width="100%"/>
